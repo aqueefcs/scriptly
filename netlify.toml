@@ -1,0 +1,34 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "functions"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/api/snippets/create"
+  to = "/.netlify/functions/snippets-create"
+  status = 200
+
+[[redirects]]
+  from = "/api/snippets/get"
+  to = "/.netlify/functions/snippets-get"
+  status = 200
+
+[[redirects]]
+  from = "/api/snippets/update"
+  to = "/.netlify/functions/snippets-update"
+  status = 200
+
+[[redirects]]
+  from = "/api/snippets/delete"
+  to = "/.netlify/functions/snippets-delete"
+  status = 200
+
+[[redirects]]
+  from = "/api/snippets/list"
+  to = "/.netlify/functions/snippets-list"
+  status = 200
